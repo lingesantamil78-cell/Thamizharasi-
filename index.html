@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="title">Event Registration Form</h1>
+
+<form id="form">
+
+<div class="box">
+<h3>Personal Information</h3>
+
+<label>Name</label>
+<input type="text" id="name" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>Phone</label>
+<input type="tel" required>
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Gender</label>
+
+<div class="radio">
+<label><input type="radio" name="g"> Male</label>
+<label><input type="radio" name="g"> Female</label>
+<label><input type="radio" name="g"> Other</label>
+</div>
+
+</div>
+
+
+<div class="box alt">
+
+<h3>Event Selection</h3>
+
+<label>Select Event</label>
+
+<select>
+<option>Workshop</option>
+<option>Seminar</option>
+<option>Hackathon</option>
+<option>Technical Talk</option>
+</select>
+
+<label>Participation Mode</label>
+
+<div class="radio">
+<label><input type="radio" name="mode"> Online</label>
+<label><input type="radio" name="mode"> Offline</label>
+</div>
+
+</div>
+
+
+<div class="box">
+
+<h3>Additional Details</h3>
+
+<label>College / Company</label>
+<input type="text">
+
+<label>Upload ID</label>
+<input type="file">
+
+<label>Comments</label>
+<textarea rows="3"></textarea>
+
+</div>
+
+
+<div class="buttons">
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</div>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
